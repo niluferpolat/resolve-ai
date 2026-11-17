@@ -1,0 +1,20 @@
+services:
+  user-db:
+    image: postgres:16-alpine
+    container_name: resolveai-user-db
+    environment:
+      POSTGRES_DB: user_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+
+  ticket-db:
+    image: postgres:16-alpine
+    container_name: resolveai-ticket-db
+    environment:
+      POSTGRES_DB: ticket_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
